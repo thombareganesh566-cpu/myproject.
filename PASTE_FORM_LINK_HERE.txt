@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Project</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>MY PROJECT WEBSITE</h1>
+
+<h2>About Project</h2>
+<p>
+This project is about ...................
+</p>
+
+<h2>Project Images</h2>
+<img src="images/img1.jpg">
+<img src="images/img2.jpg">
+
+<h2>Give Feedback</h2>
+
+<iframe 
+src="https://docs.google.com/forms/d/e/1FAIpQLSdS1crVRohwY977chOKdtG7H2NZ7KiyBdwOOmfXqwXdLJC3QA/viewform?usp=dialog" 
+width="100%" 
+height="400">
+</iframe>
+
+</body>
+</html>
